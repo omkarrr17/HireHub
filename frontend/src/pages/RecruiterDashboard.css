@@ -1,0 +1,665 @@
+/* =========================================
+   HIREHUB - RECRUITER DASHBOARD
+========================================= */
+
+.recruiter-dashboard {
+    min-height: calc(100vh - 80px);
+    padding: 45px 7%;
+    background: #f4f6fb;
+    color: #18243b;
+}
+
+/* Welcome banner */
+
+.recruiter-welcome {
+    position: relative;
+    overflow: hidden;
+    padding: 43px 48px;
+    min-height: 205px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: linear-gradient(115deg, #142b59, #244c9e 55%, #3974dc);
+    box-shadow: 0 12px 30px rgba(31, 70, 145, 0.16);
+}
+
+.recruiter-welcome::after {
+    content: "";
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    right: -70px;
+    top: -130px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    box-shadow:
+            0 0 0 35px rgba(255,255,255,0.035),
+            0 0 0 70px rgba(255,255,255,0.025);
+}
+
+.recruiter-welcome > div {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+.recruiter-label {
+    display: inline-block;
+    color: #c4d8ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.recruiter-welcome h1 {
+    color: #fff;
+    font-size: clamp(27px, 3vw, 36px);
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    margin: 0 0 12px;
+}
+
+.recruiter-welcome p {
+    color: #e1eaff;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Statistics */
+
+.recruiter-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 45px;
+}
+
+.recruiter-stat-card {
+    background: #fff;
+    border: 1px solid #e8edf5;
+    border-radius: 15px;
+    padding: 23px;
+    box-shadow: 0 5px 18px rgba(24, 42, 75, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recruiter-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(24, 42, 75, 0.08);
+}
+
+.recruiter-stat-icon {
+    display: block;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.recruiter-stat-card h3 {
+    color: #2459bd;
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0 0 6px;
+}
+
+.recruiter-stat-card p {
+    color: #718096;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Messages */
+
+.recruiter-success,
+.recruiter-error {
+    padding: 14px 17px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: 550;
+}
+
+.recruiter-success {
+    background: #eaf8f0;
+    border: 1px solid #ccebd9;
+    color: #16834b;
+}
+
+.recruiter-error {
+    background: #fff0f0;
+    border: 1px solid #f5d2d2;
+    color: #c0392b;
+}
+
+/* Section headings */
+
+.recruiter-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.recruiter-section-heading h2 {
+    color: #18243b;
+    font-size: 24px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+    margin: 0 0 8px;
+}
+
+.recruiter-section-heading p {
+    color: #78859a;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Form section */
+
+.recruiter-form-section,
+.recruiter-jobs-section,
+.recruiter-applications-section {
+    margin-top: 45px;
+}
+
+.recruiter-job-form {
+    background: #fff;
+    border: 1px solid #e7ebf3;
+    border-radius: 17px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(24, 42, 75, 0.04);
+}
+
+.recruiter-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.recruiter-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.recruiter-form-group label {
+    color: #33425e;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.recruiter-form-group input,
+.recruiter-form-group select,
+.recruiter-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background: #fbfcfe;
+    color: #24334e;
+    border: 1px solid #dfe5ef;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recruiter-form-group input,
+.recruiter-form-group select {
+    min-height: 45px;
+}
+
+.recruiter-form-group textarea {
+    resize: vertical;
+    min-height: 125px;
+    line-height: 1.6;
+}
+
+.recruiter-form-group input:focus,
+.recruiter-form-group select:focus,
+.recruiter-form-group textarea:focus {
+    border-color: #3974dc;
+    box-shadow: 0 0 0 3px rgba(57, 116, 220, 0.10);
+    background: #fff;
+}
+
+.recruiter-full-width {
+    grid-column: 1 / -1;
+}
+
+.recruiter-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.recruiter-primary-button,
+.recruiter-secondary-button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.recruiter-primary-button {
+    background: #285bc0;
+    color: #fff;
+}
+
+.recruiter-primary-button:hover {
+    background: #19479f;
+    transform: translateY(-1px);
+}
+
+.recruiter-secondary-button {
+    background: #eef2f8;
+    color: #43516b;
+}
+
+.recruiter-secondary-button:hover {
+    background: #e1e8f3;
+}
+
+.recruiter-primary-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Job list */
+
+.recruiter-jobs-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.recruiter-job-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #e7ebf3;
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 5px 20px rgba(24, 42, 75, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recruiter-job-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(35, 75, 145, 0.08);
+}
+
+.recruiter-job-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.recruiter-job-heading h3 {
+    color: #1c2c49;
+    font-size: 18px;
+    margin: 0 0 7px;
+}
+
+.recruiter-job-heading p {
+    color: #3565bf;
+    font-size: 13px;
+    font-weight: 650;
+    margin: 0;
+}
+
+.recruiter-job-badge {
+    flex-shrink: 0;
+    background: #eaf8f0;
+    color: #16834b;
+    border: 1px solid #d4f0df;
+    border-radius: 30px;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.recruiter-job-description {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 18px 0;
+}
+
+.recruiter-job-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 17px;
+}
+
+.recruiter-job-details span {
+    background: #f3f6fb;
+    color: #52627b;
+    border: 1px solid #e9eef6;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.recruiter-job-owner {
+    color: #8994a6;
+    font-size: 11px;
+    margin-top: auto;
+}
+
+.recruiter-job-actions {
+    display: flex;
+    gap: 10px;
+    border-top: 1px solid #edf0f5;
+    padding-top: 16px;
+    margin-top: 17px;
+}
+
+.recruiter-edit-button,
+.recruiter-delete-button {
+    padding: 9px 17px;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.recruiter-edit-button {
+    background: #eaf1ff;
+    color: #285bc0;
+}
+
+.recruiter-edit-button:hover {
+    background: #dce8ff;
+}
+
+.recruiter-delete-button {
+    background: #fff0f0;
+    color: #c0392b;
+}
+
+.recruiter-delete-button:hover {
+    background: #ffe0e0;
+}
+
+/* Applications section */
+
+.recruiter-pending-summary {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: #fff8e8;
+    border: 1px solid #f3e4b7;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+}
+
+.recruiter-pending-summary strong {
+    color: #a66b00;
+    font-size: 24px;
+}
+
+.recruiter-pending-summary span {
+    color: #866b37;
+    font-size: 13px;
+}
+
+.recruiter-applications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.recruiter-application-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid #e7ebf3;
+    border-radius: 15px;
+    padding: 23px 25px;
+    box-shadow: 0 5px 18px rgba(24, 42, 75, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recruiter-application-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(24, 42, 75, 0.08);
+}
+
+.recruiter-candidate-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.recruiter-candidate-info h3 {
+    color: #1c2c49;
+    font-size: 17px;
+    margin: 0 0 6px;
+}
+
+.recruiter-candidate-info > p {
+    color: #718096;
+    font-size: 13px;
+    margin: 0 0 13px;
+}
+
+.recruiter-applied-job {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.recruiter-applied-job strong {
+    color: #3565bf;
+}
+
+.recruiter-applied-job span {
+    color: #718096;
+}
+
+.recruiter-applied-date {
+    color: #8994a6;
+    font-size: 11px;
+}
+
+.recruiter-application-actions {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.recruiter-application-actions > span {
+    display: inline-flex;
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.recruiter-status-accepted {
+    background: #e8f7ee;
+    color: #16834b;
+    border: 1px solid #ccebd9;
+}
+
+.recruiter-status-rejected {
+    background: #fff0f0;
+    color: #c0392b;
+    border: 1px solid #f5d2d2;
+}
+
+.recruiter-status-pending {
+    background: #fff6df;
+    color: #a66b00;
+    border: 1px solid #f3e4b7;
+}
+
+.recruiter-decision-buttons {
+    display: flex;
+    gap: 9px;
+}
+
+.recruiter-accept-button,
+.recruiter-reject-button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.recruiter-accept-button {
+    background: #16834b;
+    color: #fff;
+}
+
+.recruiter-accept-button:hover {
+    background: #106a3c;
+}
+
+.recruiter-reject-button {
+    background: #fff0f0;
+    color: #c0392b;
+}
+
+.recruiter-reject-button:hover {
+    background: #ffe0e0;
+}
+
+.recruiter-decision-buttons button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.recruiter-updating {
+    color: #718096;
+    font-size: 11px;
+}
+
+/* Empty and loading states */
+
+.recruiter-loading,
+.recruiter-empty {
+    background: #fff;
+    border: 1px solid #e7ebf3;
+    border-radius: 15px;
+    padding: 40px 25px;
+    text-align: center;
+    color: #718096;
+}
+
+.recruiter-empty h3 {
+    color: #253653;
+    font-size: 18px;
+    margin: 0 0 9px;
+}
+
+.recruiter-empty p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 1050px) {
+    .recruiter-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recruiter-jobs-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .recruiter-dashboard {
+        padding: 25px 16px;
+    }
+
+    .recruiter-welcome {
+        min-height: auto;
+        padding: 30px 24px;
+        border-radius: 15px;
+    }
+
+    .recruiter-welcome h1 {
+        font-size: 26px;
+    }
+
+    .recruiter-welcome p {
+        font-size: 13px;
+    }
+
+    .recruiter-stats {
+        gap: 12px;
+    }
+
+    .recruiter-stat-card {
+        padding: 18px;
+    }
+
+    .recruiter-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .recruiter-job-form {
+        padding: 20px;
+    }
+
+    .recruiter-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recruiter-full-width {
+        grid-column: auto;
+    }
+
+    .recruiter-form-actions {
+        flex-direction: column;
+    }
+
+    .recruiter-primary-button,
+    .recruiter-secondary-button {
+        width: 100%;
+    }
+
+    .recruiter-application-card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .recruiter-application-actions {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .recruiter-decision-buttons {
+        width: 100%;
+    }
+
+    .recruiter-decision-buttons button {
+        flex: 1;
+    }
+}

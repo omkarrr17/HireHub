@@ -1,0 +1,557 @@
+/* =========================================
+   HIREHUB - CANDIDATE DASHBOARD
+   Complete Styling
+========================================= */
+
+.candidate-dashboard {
+    min-height: calc(100vh - 80px);
+    padding: 48px 7%;
+    background: #f4f6fb;
+    color: #18243b;
+    font-family: inherit;
+}
+
+/* =========================================
+   WELCOME BANNER
+========================================= */
+
+.candidate-welcome {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    min-height: 210px;
+    padding: 42px 48px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: linear-gradient(
+            115deg,
+            #142b59 0%,
+            #244c9e 55%,
+            #3974dc 100%
+    );
+    box-shadow: 0 12px 30px rgba(31, 70, 145, 0.16);
+}
+
+.candidate-welcome::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    right: -75px;
+    top: -130px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 50%;
+    box-shadow:
+            0 0 0 35px rgba(255, 255, 255, 0.035),
+            0 0 0 70px rgba(255, 255, 255, 0.025);
+}
+
+.candidate-welcome > div {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+.dashboard-label {
+    display: inline-block;
+    color: #c4d8ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.candidate-welcome h1 {
+    color: #ffffff;
+    font-size: clamp(27px, 3vw, 36px);
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    margin: 0 0 12px;
+}
+
+.candidate-welcome p {
+    color: #e1eaff;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================================
+   STATISTICS CARDS
+========================================= */
+
+.candidate-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 48px;
+}
+
+.candidate-stat-card {
+    position: relative;
+    background: #ffffff;
+    padding: 25px 27px;
+    border: 1px solid #e8edf5;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(24, 42, 75, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.candidate-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(24, 42, 75, 0.08);
+}
+
+.candidate-stat-card h3 {
+    color: #2459bd;
+    font-size: 32px;
+    font-weight: 750;
+    margin: 0 0 7px;
+}
+
+.candidate-stat-card p {
+    color: #718096;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.candidate-content {
+    width: 100%;
+}
+
+.candidate-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.candidate-section-heading h2 {
+    color: #18243b;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+    margin: 0 0 8px;
+}
+
+.candidate-section-heading p {
+    color: #78859a;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* =========================================
+   JOB LISTING GRID
+========================================= */
+
+.candidate-job-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* =========================================
+   JOB CARDS
+========================================= */
+
+.candidate-job-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e7ebf3;
+    border-radius: 17px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(24, 42, 75, 0.045);
+    transition:
+            transform 0.22s ease,
+            box-shadow 0.22s ease,
+            border-color 0.22s ease;
+}
+
+.candidate-job-card:hover {
+    transform: translateY(-5px);
+    border-color: #c8d8f7;
+    box-shadow: 0 14px 30px rgba(35, 75, 145, 0.10);
+}
+
+/* Job title and company */
+
+.candidate-job-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.candidate-job-top h3 {
+    color: #1c2c49;
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.4;
+    margin: 0 0 7px;
+}
+
+.candidate-company {
+    color: #3565bf;
+    font-size: 14px;
+    font-weight: 650;
+    margin: 0;
+}
+
+/* Active badge */
+
+.candidate-job-status {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #eaf8f0;
+    color: #16834b;
+    border: 1px solid #d4f0df;
+    border-radius: 30px;
+    padding: 6px 11px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Job description */
+
+.candidate-job-description {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.75;
+    margin: 0 0 20px;
+    min-height: 45px;
+}
+
+/* Job details */
+
+.candidate-job-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.candidate-job-details span {
+    display: inline-flex;
+    align-items: center;
+    background: #f3f6fb;
+    color: #52627b;
+    border: 1px solid #e9eef6;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+/* Job footer */
+
+.candidate-job-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 17px;
+    border-top: 1px solid #edf0f5;
+}
+
+.candidate-job-footer span {
+    color: #8994a6;
+    font-size: 11px;
+}
+
+/* Apply button */
+
+.candidate-job-footer button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #285bc0;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 19px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(40, 91, 192, 0.15);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.candidate-job-footer button:hover:not(:disabled) {
+    background: #19479f;
+    transform: translateY(-1px);
+}
+
+.candidate-job-footer button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* =========================================
+   MY APPLICATIONS SECTION
+========================================= */
+
+.candidate-applications-section {
+    margin-top: 55px;
+    padding-bottom: 40px;
+}
+
+.candidate-applications-section .candidate-section-heading {
+    margin-bottom: 25px;
+}
+
+/* Application cards grid */
+
+.candidate-applications-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+/* Individual application card */
+
+.candidate-application-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    min-width: 0;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e7ebf3;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(24, 42, 75, 0.045);
+    transition:
+            transform 0.22s ease,
+            box-shadow 0.22s ease,
+            border-color 0.22s ease;
+}
+
+.candidate-application-card:hover {
+    transform: translateY(-4px);
+    border-color: #c8d8f7;
+    box-shadow: 0 12px 25px rgba(35, 75, 145, 0.09);
+}
+
+/* Application information */
+
+.candidate-application-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.candidate-application-info h3 {
+    color: #1c2c49;
+    font-size: 17px;
+    font-weight: 750;
+    margin: 0 0 8px;
+    line-height: 1.4;
+}
+
+.candidate-application-info p {
+    color: #3565bf;
+    font-size: 14px;
+    font-weight: 650;
+    margin: 0 0 12px;
+}
+
+.candidate-application-info > span {
+    display: block;
+    color: #8994a6;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Application status badge */
+
+.candidate-application-status {
+    flex-shrink: 0;
+}
+
+.candidate-application-status > span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Accepted */
+
+.status-accepted {
+    background: #e8f7ee;
+    color: #16834b;
+    border: 1px solid #ccebd9;
+}
+
+/* Rejected */
+
+.status-rejected {
+    background: #fff0f0;
+    color: #c0392b;
+    border: 1px solid #f5d2d2;
+}
+
+/* Pending */
+
+.status-pending {
+    background: #fff6df;
+    color: #a66b00;
+    border: 1px solid #f3e4b7;
+}
+
+/* =========================================
+   LOADING AND EMPTY STATES
+========================================= */
+
+.candidate-loading,
+.candidate-empty {
+    background: #ffffff;
+    border: 1px solid #e7ebf3;
+    border-radius: 15px;
+    padding: 45px 25px;
+    text-align: center;
+    color: #718096;
+}
+
+.candidate-empty h3 {
+    color: #253653;
+    font-size: 19px;
+    margin: 0 0 9px;
+}
+
+.candidate-empty p {
+    color: #718096;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================================
+   SUCCESS AND ERROR MESSAGES
+========================================= */
+
+.candidate-success,
+.candidate-error {
+    padding: 14px 17px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: 550;
+}
+
+.candidate-success {
+    background: #eaf8f0;
+    border: 1px solid #ccebd9;
+    color: #16834b;
+}
+
+.candidate-error {
+    background: #fff0f0;
+    border: 1px solid #f5d2d2;
+    color: #c0392b;
+}
+
+/* =========================================
+   RESPONSIVE TABLET DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+    .candidate-dashboard {
+        padding: 35px 5%;
+    }
+
+    .candidate-job-list,
+    .candidate-applications-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+    .candidate-dashboard {
+        padding: 25px 16px;
+    }
+
+    .candidate-welcome {
+        min-height: auto;
+        padding: 30px 24px;
+        border-radius: 15px;
+    }
+
+    .candidate-welcome h1 {
+        font-size: 26px;
+    }
+
+    .candidate-welcome p {
+        font-size: 13px;
+    }
+
+    .candidate-stats {
+        grid-template-columns: 1fr;
+        gap: 13px;
+        margin-bottom: 35px;
+    }
+
+    .candidate-stat-card {
+        padding: 20px;
+    }
+
+    .candidate-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .candidate-job-card {
+        padding: 19px;
+    }
+
+    .candidate-job-top {
+        flex-direction: column;
+    }
+
+    .candidate-job-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .candidate-job-footer button {
+        width: 100%;
+    }
+
+    .candidate-applications-section {
+        margin-top: 40px;
+    }
+
+    .candidate-application-card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .candidate-application-status {
+        margin-top: 5px;
+    }
+}
