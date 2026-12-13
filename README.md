@@ -316,6 +316,32 @@ This project demonstrates practical experience with:
 - Role-based access control.
 - Git and GitHub version control.
 
+📸 Application Screenshots
+
+Home Page
+
+"HireHub Home" (screenshots/Home.png)
+
+Login Page
+
+"Login" (screenshots/Login.png)
+
+Registration Page
+
+"Register" (screenshots/Register.png)
+
+Candidate Dashboard
+
+"Candidate Dashboard" (screenshots/Candidate-Dashboard.png)
+
+Recruiter Dashboard
+
+"Recruiter Dashboard" (screenshots/Recruiter-Dashboard.png)
+
+Recruiter Job Publishing
+
+"Recruiter Job Publishing" (screenshots/Recruiter-Job%20Publishing.png)
+
 Author
 
 Omkar Prajapati
