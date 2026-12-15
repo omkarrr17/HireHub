@@ -94,7 +94,10 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:5173")
+                List.of(
+                        "http://localhost:5173",
+                        "https://hirehub-frontend-99ue.onrender.com"
+                )
         );
 
         configuration.setAllowedMethods(
