@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-        baseURL: 'http://192.168.0.101:8080/api',
+        baseURL: 'https://hirehub-gdi9.onrender.com',
     headers: {
         'Content-Type': 'application/json',
     },
